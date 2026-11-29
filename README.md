@@ -57,8 +57,7 @@ propaganda-detection-system/
 
 Clone the repository:
 
-git clone [https://github.com/yourusername/propaganda-detection-system.git](https://github.com/mamidalasathvika15/Propganda_detection)
-
+git clone [https://github.com/yourusername/propaganda-detection-system.git](https://github.com/obagavathsai-max/Propaganda_detection.git)
 Install dependencies:
 
 pip install -r requirements.txt
